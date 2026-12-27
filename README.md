@@ -1,8 +1,8 @@
 # When the Evidence Is Misaligned: Which RAG System Comparisons Survive Annotation Errors?
 
-**Daniel Tao** · Preprint · 27 December 2026 (UTC) · Version 1.0.0 · Not peer reviewed
+**Haojie Tao (陶浩杰)** · Preprint · 27 December 2026 (UTC) · Version 1.0.1 · Not peer reviewed
 
-[Read the paper](paper.pdf) · [Version 1.0.0](https://github.com/Dannytao2004/when-the-evidence-is-misaligned/releases/tag/v1.0.0) · [Citation](CITATION.cff)
+[Read the paper](paper.pdf) · [Version 1.0.1](https://github.com/Dannytao2004/when-the-evidence-is-misaligned/releases/tag/v1.0.1) · [Citation](CITATION.cff)
 
 How much of a retrieval-augmented generation leaderboard can we trust when the evidence shown to assessors is wrong?
 
@@ -24,6 +24,6 @@ The main analysis keeps the original set of scored rows fixed. The 214 unresolve
 
 ## Citation
 
-Tao, Daniel (2026). *When the Evidence Is Misaligned: Which RAG System Comparisons Survive Annotation Errors?* Preprint, version 1.0.0. https://github.com/Dannytao2004/when-the-evidence-is-misaligned/releases/tag/v1.0.0
+Tao, Haojie (2026). *When the Evidence Is Misaligned: Which RAG System Comparisons Survive Annotation Errors?* Preprint, version 1.0.1. https://github.com/Dannytao2004/when-the-evidence-is-misaligned/releases/tag/v1.0.1
 
 [SHA-256 checksums](SHA256SUMS) cover the files in this release.
