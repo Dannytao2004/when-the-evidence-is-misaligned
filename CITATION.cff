@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the preprint if you use these findings."
+title: "When the Evidence Is Misaligned: Which RAG System Comparisons Survive Annotation Errors?"
+authors:
+  - family-names: Tao
+    given-names: Daniel
+version: "1.0.0"
+date-released: 2026-12-27
+url: "https://github.com/Dannytao2004/when-the-evidence-is-misaligned"
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Tao
+      given-names: Daniel
+  title: "When the Evidence Is Misaligned: Which RAG System Comparisons Survive Annotation Errors?"
+  year: 2026
+  notes: "Preprint, version 1.0.0"
+  url: "https://github.com/Dannytao2004/when-the-evidence-is-misaligned/releases/tag/v1.0.0"
